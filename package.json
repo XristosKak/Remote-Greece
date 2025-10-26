@@ -1,0 +1,15 @@
+{
+  "name": "remote-greece",
+  "version": "0.0.1",
+  "description": "Express server project",
+  "main": "app/index.js",
+  "type": "module" ,
+  "scripts": {
+    "start": "express.js"
+  },
+  "author": "Christos Kakoulakis",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
